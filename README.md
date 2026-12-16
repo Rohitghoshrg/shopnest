@@ -1,33 +1,20 @@
 <p align="center">
-  <img src="logo.png" alt="ShopNest" width="240">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0033,50:3B1D8F,100:00C9FF&height=230&section=header&text=ShopNest%20%F0%9F%9B%8D%EF%B8%8F&fontSize=46&fontColor=ffffff&animation=twinkling&desc=A%20simple%20online%20shop%20for%20Bangladesh%20%E2%80%94%20under%20the%20stars&descSize=17&descAlignY=72" alt="ShopNest 🛍️"/>
 </p>
 
-<h1 align="center">ShopNest 🛍️</h1>
+<p align="center">✨ ⭐ 🌌 ⭐ ✨ &nbsp;·&nbsp; <i>Thousands of stars, one universe of code</i> &nbsp;·&nbsp; ✨ ⭐ 🌌 ⭐ ✨</p>
+<p align="center">☀️ 🌍 🔴 Mars · 🪐 Saturn · 🌙 Moon · ☄️ Shooting Stars · 🔭 Telescope · 👨‍🚀 Astronaut · 🚀 Rocket · 🌌 Nebula ✨</p>
 
-<p align="center"><strong>A simple online shop for Bangladesh</strong><br>Daraz-style shopping — 450 products, 15 categories, login, cart, checkout, order tracking & an admin dashboard.</p>
 
 <p align="center">
-  <a href="https://rohitghoshrg.github.io/shopnest/"><strong>🌐 Live Demo</strong></a>
-  &nbsp;•&nbsp;
-  <a href="#-how-to-run-it">How to run</a>
-  &nbsp;•&nbsp;
-  <a href="#-features">Features</a>
-  &nbsp;•&nbsp;
-  <a href="#-firebase-setup">Firebase setup</a>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/GitHub%20Pages-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages"/>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase">
-  <img src="https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firestore">
-  <img src="https://img.shields.io/badge/GitHub_Pages-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages">
-</p>
-
----
-
-## ✨ Features
+## 🪐 Features
 
 | Feature | What it does |
 | --- | --- |
@@ -141,3 +128,17 @@ Until step 4 is done, the shop still works locally: products show from `js/data.
 ---
 
 <p align="center">Made with ❤️ in Bangladesh 🇧🇩</p>
+
+<p align="center">✨ ⭐ 🌌 ⭐ ✨ ⭐ 🌌 ⭐ ✨ ⭐ 🌌 ⭐ ✨</p>
+
+<p align="center">
+  <b>🌠 Built under a sky full of stars by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
+  Web Developer &amp; Digital Marketer · CSE, Southeast University · Dhaka, Bangladesh 🇧🇩<br/>
+  <a href="https://rohitghoshrg.github.io/My-Portfolio/">🌐 Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/rohitghoshbd/">💼 LinkedIn</a> ·
+  <a href="https://github.com/Rohitghoshrg">🐙 GitHub</a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:3B1D8F,100:0B0033&height=110&section=footer&animation=twinkling" alt="footer"/>
+</p>
