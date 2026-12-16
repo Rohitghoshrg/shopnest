@@ -1,9 +1,7 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0033,50:3B1D8F,100:00C9FF&height=230&section=header&text=ShopNest%20%F0%9F%9B%8D%EF%B8%8F&fontSize=46&fontColor=ffffff&animation=twinkling&desc=A%20simple%20online%20shop%20for%20Bangladesh%20%E2%80%94%20under%20the%20stars&descSize=17&descAlignY=72" alt="ShopNest 🛍️"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0033,50:3B1D8F,100:00C9FF&height=170&section=header&text=ShopNest%20%F0%9F%9B%8D%EF%B8%8F&fontSize=46&fontColor=ffffff&animation=twinkling&desc=A%20simple%20online%20shop%20for%20Bangladesh%20%E2%80%94%20under%20the%20stars&descSize=17&descAlignY=72" alt="ShopNest 🛍️"/>
 </p>
 
-<p align="center">✨ ⭐ 🌌 ⭐ ✨ &nbsp;·&nbsp; <i>Thousands of stars, one universe of code</i> &nbsp;·&nbsp; ✨ ⭐ 🌌 ⭐ ✨</p>
-<p align="center">☀️ 🌍 🔴 Mars · 🪐 Saturn · 🌙 Moon · ☄️ Shooting Stars · 🔭 Telescope · 👨‍🚀 Astronaut · 🚀 Rocket · 🌌 Nebula ✨</p>
 
 
 <p align="center">
@@ -129,7 +127,6 @@ Until step 4 is done, the shop still works locally: products show from `js/data.
 
 <p align="center">Made with ❤️ in Bangladesh 🇧🇩</p>
 
-<p align="center">✨ ⭐ 🌌 ⭐ ✨ ⭐ 🌌 ⭐ ✨ ⭐ 🌌 ⭐ ✨</p>
 
 <p align="center">
   <b>🌠 Built under a sky full of stars by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
