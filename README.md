@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0033,50:3B1D8F,100:00C9FF&height=170&section=header&text=ShopNest%20%F0%9F%9B%8D%EF%B8%8F&fontSize=46&fontColor=ffffff&animation=twinkling&desc=A%20simple%20online%20shop%20for%20Bangladesh%20%E2%80%94%20under%20the%20stars&descSize=17&descAlignY=72" alt="ShopNest 🛍️"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF512F,50:F09819,100:FFB75E&height=170&section=header&text=ShopNest%20%F0%9F%9B%8D%EF%B8%8F&fontSize=46&fontColor=ffffff&animation=twinkling&desc=A%20simple%20online%20shop%20for%20Bangladesh%20%E2%80%94%20under%20the%20stars&descSize=17&descAlignY=72" alt="ShopNest 🛍️"/>
 </p>
 
 
@@ -129,7 +129,7 @@ Until step 4 is done, the shop still works locally: products show from `js/data.
 
 
 <p align="center">
-  <b>🌠 Built under a sky full of stars by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
+  <b>Built by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
   Web Developer &amp; Digital Marketer · CSE, Southeast University · Dhaka, Bangladesh 🇧🇩<br/>
   <a href="https://rohitghoshrg.github.io/My-Portfolio/">🌐 Portfolio</a> ·
   <a href="https://www.linkedin.com/in/rohitghoshbd/">💼 LinkedIn</a> ·
@@ -137,5 +137,5 @@ Until step 4 is done, the shop still works locally: products show from `js/data.
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:3B1D8F,100:0B0033&height=110&section=footer&animation=twinkling" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF512F,50:F09819,100:FFB75E&height=110&section=footer&animation=twinkling" alt="footer"/>
 </p>
