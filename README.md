@@ -1,18 +1,22 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF512F,50:F09819,100:FFB75E&height=170&section=header&text=ShopNest%20%F0%9F%9B%8D%EF%B8%8F&fontSize=46&fontColor=ffffff&animation=twinkling&desc=A%20simple%20online%20shop%20for%20Bangladesh%20%E2%80%94%20under%20the%20stars&descSize=17&descAlignY=72" alt="ShopNest 🛍️"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FDE68A,50:FED7AA,100:FBCFE8&height=190&section=header&text=ShopNest%20%F0%9F%9B%92&fontSize=42&fontColor=334155&animation=fadeIn&desc=A%20simple%20online%20shop%20for%20Bangladesh&descSize=16&descAlignY=74" alt="ShopNest" width="100%"/>
 </p>
-
-
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/GitHub%20Pages-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=EA580C&center=true&vCenter=true&width=680&lines=A%20simple%20online%20shop%20for%20Bangladesh;Built+by+Rohit+Ghosh;Frontend+Web+Developer+%7C+Digital+Marketer" alt="A simple online shop for Bangladesh"/>
 </p>
 
-## 🪐 Features
+<p align="center"><a href="https://rohitghoshrg.github.io/shopnest/"><img src="https://img.shields.io/badge/🌐_Live-Visit_Project-EA580C?style=for-the-badge" alt="Live project"/></a> <a href="https://github.com/Rohitghoshrg/shopnest"><img src="https://img.shields.io/badge/GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/> <img src="https://img.shields.io/badge/GitHub%20Pages-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages"/>
+</p>
+
+<table align="center"><tr><td align="center" width="25%">🛍️<br/><b>450 Products</b><br/><sub>15 categories</sub></td><td align="center" width="25%">🛒<br/><b>Cart & Checkout</b><br/><sub>Smooth shopping flow</sub></td><td align="center" width="25%">📦<br/><b>Order Tracking</b><br/><sub>Customer updates</sub></td><td align="center" width="25%">🛠️<br/><b>Admin Panel</b><br/><sub>Manage the shop</sub></td></tr></table>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:FDE68A,50:FED7AA,100:FBCFE8&height=4&section=header" width="100%" alt=""/></p>
+
+## ✨ Features
 
 | Feature | What it does |
 | --- | --- |
@@ -64,9 +68,9 @@ shopnest/
 1. Open this folder in **VS Code**.
 2. Install the **Live Server** extension.
 3. Right-click `index.html` → **Open with Live Server**.
-4. The shop opens at `http://127.0.0.1:5500` (or similar).
+4. The shop opens at `your local Live Server address` (or similar).
 
-> ⚠️ **Do NOT double-click `index.html`.** That opens it as a file and login will not work — the shop must be served over http. If you see only the header and footer and no products, you opened it as a file. Use Live Server (or `python -m http.server 8000` in this folder, then open `http://localhost:8000`).
+> ⚠️ **Do NOT double-click `index.html`.** That opens it as a file and login will not work — the shop must be served over http. If you see only the header and footer and no products, you opened it as a file. Use Live Server (or `python -m http.server 8000` in this folder, then open `your local server address`).
 
 ## 🛒 How shopping works
 
@@ -127,15 +131,13 @@ Until step 4 is done, the shop still works locally: products show from `js/data.
 
 <p align="center">Made with ❤️ in Bangladesh 🇧🇩</p>
 
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:FDE68A,50:FED7AA,100:FBCFE8&height=4&section=header" width="100%" alt=""/></p>
 
 <p align="center">
-  <b>Built by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
-  Web Developer &amp; Digital Marketer · CSE, Southeast University · Dhaka, Bangladesh 🇧🇩<br/>
+  <b>Built by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b> · Frontend Web Developer & Digital Marketer · Dhaka, Bangladesh<br/>
   <a href="https://rohitghoshrg.github.io/My-Portfolio/">🌐 Portfolio</a> ·
   <a href="https://www.linkedin.com/in/rohitghoshbd/">💼 LinkedIn</a> ·
   <a href="https://github.com/Rohitghoshrg">🐙 GitHub</a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF512F,50:F09819,100:FFB75E&height=110&section=footer&animation=twinkling" alt="footer"/>
-</p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FDE68A,50:FED7AA,100:FBCFE8&height=100&section=footer" alt="" width="100%"/></p>
